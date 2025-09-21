@@ -103,7 +103,7 @@ function eliminarDelCarrito(index){
 function actualizarCantidad(index, nuevaCantidad){
     if(index >= 0 && index < carrito.length){
         if(nuevaCantidad <= 0){
-            eliminarDelCarrito(index); // si ponen 0, se elimina
+            eliminarDelCarrito(index);
         } else {
             carrito[index].cantidad = nuevaCantidad;
             console.log("La cantidad de " + carrito[index].nombre + " actualizada a " + nuevaCantidad);
@@ -159,6 +159,7 @@ do {
 } while(opcion !== productos.length + 5);
 
 console.log("Gracias por visitar la tienda.");
+
 
 
 
